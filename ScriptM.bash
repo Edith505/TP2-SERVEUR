@@ -41,3 +41,5 @@ while IFS=';' read -r login mot_de_passe departement; do
 done < "$CSV_FILE"
 
 echo "Traitement terminé."
+
+echo "done"

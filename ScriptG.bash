@@ -57,3 +57,5 @@ ls -l /home/
 # Vérifier les comptes locaux
 #-----------------------------
 cat /etc/passwd
+
+echo "done"

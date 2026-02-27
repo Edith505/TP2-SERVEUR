@@ -82,3 +82,5 @@ echo "  samba-tool user list"
 echo "  samba-tool group list"
 echo "  ls -l /home/"
 echo "  cat /etc/passwd"
+
+echo "done"
